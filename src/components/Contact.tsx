@@ -18,7 +18,7 @@ function Contact() {
         </a>
 
         <a
-          href="https://instagram.com/_abudlhafizh"
+          href="https://instagram.com/_abdulhafizh"
           target="_blank"
           rel="noreferrer"
           className="contact__card"
@@ -26,7 +26,7 @@ function Contact() {
           <FaInstagram className="contact__icon" />
           <div>
             <p className="contact__label">Instagram</p>
-            <p className="contact__value">@_abudlhafizh</p>
+            <p className="contact__value">@_abdulhafizh</p>
           </div>
         </a>
       </div>

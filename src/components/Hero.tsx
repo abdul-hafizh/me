@@ -31,12 +31,12 @@ function Hero() {
             <FaEnvelope /> Hubungi Saya
           </a>
           <a
-            href="https://instagram.com/_abudlhafizh"
+            href="https://instagram.com/_abdulhafizh"
             target="_blank"
             rel="noreferrer"
             className="btn btn--ghost"
           >
-            <FaInstagram /> @_abudlhafizh
+            <FaInstagram /> @_abdulhafizh
           </a>
         </div>
       </div>
