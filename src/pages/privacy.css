@@ -1,0 +1,290 @@
+/* Halaman Kebijakan Privasi Gymin — tema gelap portfolio + aksen biru Gymin. */
+.privacy {
+  --g-blue: #4fa3ff;
+  --g-blue-2: #1e6bf0;
+  --g-gradient: linear-gradient(135deg, #4fa3ff 0%, #1e6bf0 55%, #0b3e9e 100%);
+  --g-soft: rgba(79, 163, 255, 0.12);
+  --g-border: rgba(79, 163, 255, 0.22);
+
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 420px at 50% -120px, rgba(30, 107, 240, 0.28), transparent 70%),
+    var(--bg);
+}
+
+.privacy ::selection {
+  background: var(--g-blue-2);
+}
+
+/* Hero */
+.privacy__hero {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 20px 40px;
+  text-align: center;
+}
+
+.privacy__back {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  padding: 8px 14px;
+  border: 1px solid var(--g-border);
+  border-radius: 999px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.privacy__back:hover {
+  color: var(--text);
+  border-color: var(--g-blue);
+}
+
+.privacy__logo {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 16px;
+  border-radius: 24px;
+  box-shadow: 0 18px 40px -16px rgba(30, 107, 240, 0.7);
+}
+
+.privacy__eyebrow {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--g-blue);
+}
+
+.privacy__title {
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 6px 0 10px;
+}
+
+.privacy__meta {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
+.privacy__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.privacy__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--g-soft);
+  border: 1px solid var(--g-border);
+}
+
+.privacy__badge svg {
+  color: var(--g-blue);
+}
+
+/* Layout */
+.privacy__layout {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+@media (min-width: 900px) {
+  .privacy__layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .privacy__toc {
+    position: sticky;
+    top: 24px;
+  }
+}
+
+/* Daftar isi */
+.privacy__toc {
+  background: var(--surface);
+  border: 1px solid var(--g-border);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+.privacy__toc-title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+}
+
+.privacy__toc ol {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
+.privacy__toc a {
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.privacy__toc a:hover {
+  color: var(--g-blue);
+}
+
+/* Isi */
+.privacy__content {
+  display: grid;
+  gap: 16px;
+}
+
+.privacy__section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px 22px 20px;
+  scroll-margin-top: 24px;
+}
+
+.privacy__section h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.privacy__num {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #fff;
+  background: var(--g-gradient);
+}
+
+.privacy__section p,
+.privacy__section li,
+.privacy__meta {
+  overflow-wrap: anywhere;
+}
+
+.privacy__section p {
+  line-height: 1.75;
+}
+
+.privacy__section p + p,
+.privacy__section ul + p,
+.privacy__section p + ul {
+  margin-top: 12px;
+}
+
+.privacy__section ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.privacy__section li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.privacy__section li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--g-blue);
+}
+
+.privacy__section strong {
+  color: var(--text);
+}
+
+.privacy__section a:not(.privacy__contact) {
+  color: var(--g-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Kontak */
+.privacy__contact {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: var(--g-soft);
+  border: 1px solid var(--g-border);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.privacy__contact:hover {
+  transform: translateY(-2px);
+  border-color: var(--g-blue);
+}
+
+.privacy__contact svg {
+  font-size: 1.5rem;
+  color: var(--g-blue);
+  flex-shrink: 0;
+}
+
+.privacy__contact div {
+  display: grid;
+  min-width: 0;
+}
+
+.privacy__contact-label {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.privacy__contact-value {
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.privacy__footer {
+  padding: 0 20px 36px;
+  font-size: 0.82rem;
+  color: var(--text-dim);
+  text-align: center;
+}
