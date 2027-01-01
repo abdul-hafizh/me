@@ -9,12 +9,12 @@ const educations = [
   {
     year: '2019',
     degree: 'S1 - Sistem Informasi',
-    place: 'Universitas Teknologi Digital Indonesia (UTDI)',
+    place: 'STMIK AKAKOM Yogyakarta (kini UTDI)',
   },
   {
     year: '2016',
     degree: 'D3 - Manajemen Informatika',
-    place: 'STMIK AKAKOM (kini UTDI)',
+    place: 'STMIK AKAKOM Yogyakarta (kini UTDI)',
   },
   {
     year: '2013',
