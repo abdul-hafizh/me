@@ -5,6 +5,7 @@ const links = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'Tentang' },
   { href: '#skills', label: 'Skill' },
+  { href: '#projects', label: 'Proyek' },
   { href: '#experience', label: 'Pengalaman' },
   { href: '#education', label: 'Pendidikan' },
   { href: '#contact', label: 'Kontak' },

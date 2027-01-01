@@ -15,9 +15,9 @@ function Hero() {
         <p className="hero__role">Software Engineer &mdash; Full Stack Developer</p>
 
         <p className="hero__desc">
-          Berpengalaman membangun aplikasi web dan mobile end-to-end, mulai dari
-          backend, frontend, hingga integrasi AI. Berbasis di Jakarta dan selalu
-          antusias mengeksplorasi teknologi baru.
+          Berpengalaman membangun aplikasi web dan mobile end-to-end, dari e‑commerce
+          produk 3D, OCR, dan RFID sampai pencarian berbasis gambar. Terbiasa
+          mengintegrasikan pembayaran, pengiriman, notifikasi, dan AI.
         </p>
 
         <div className="hero__meta">

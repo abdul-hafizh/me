@@ -13,6 +13,7 @@ export default defineConfig({
       input: {
         main: page('./index.html'),
         gyminPrivacy: page('./gymin/privacy-policy/index.html'),
+        warungPrivacy: page('./warungjayaraya/privacy-policy/index.html'),
       },
     },
   },

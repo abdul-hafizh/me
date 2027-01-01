@@ -136,7 +136,7 @@ main {
   }
   .navbar__links--open {
     display: flex;
-    max-height: 400px;
+    max-height: 480px;
     padding: 12px 20px 24px;
   }
   .navbar__links a {
@@ -460,6 +460,60 @@ main {
   font-size: 0.75rem;
   color: var(--text-dim);
   text-align: center;
+}
+
+/* Projects */
+.projects__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  text-align: left;
+}
+
+@media (min-width: 860px) {
+  .projects__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .project-card--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.project-card__title {
+  margin: 16px 0 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.project-card__desc {
+  font-size: 0.95rem;
+  max-width: 62ch;
+}
+
+.project-card__features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 18px;
+}
+
+.project-card__features li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.project-card__features svg {
+  color: var(--accent);
 }
 
 /* Timeline (Experience & Education) */

@@ -288,3 +288,20 @@
   color: var(--text-dim);
   text-align: center;
 }
+
+/* Varian Warung Jaya Raya: merah-jingga sesuai logonya. */
+.privacy--warung {
+  --g-blue: #ff8a4c;
+  --g-blue-2: #d9261c;
+  --g-gradient: linear-gradient(135deg, #e0191f 0%, #c2410c 100%);
+  --g-soft: rgba(255, 138, 76, 0.12);
+  --g-border: rgba(255, 138, 76, 0.24);
+
+  background:
+    radial-gradient(900px 420px at 50% -120px, rgba(224, 50, 31, 0.28), transparent 70%),
+    var(--bg);
+}
+
+.privacy--warung .privacy__logo {
+  box-shadow: 0 18px 40px -16px rgba(224, 50, 31, 0.7);
+}

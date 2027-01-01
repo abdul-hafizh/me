@@ -1,16 +1,28 @@
 import type { ReactNode } from 'react'
-import { FaCubes, FaDatabase, FaFlask, FaRobot } from 'react-icons/fa6'
+import {
+  FaCreditCard,
+  FaCubes,
+  FaDatabase,
+  FaFileLines,
+  FaFlask,
+  FaRobot,
+  FaTags,
+  FaTruckFast,
+} from 'react-icons/fa6'
 import {
   SiCodeigniter,
   SiDocker,
   SiExpress,
+  SiFirebase,
   SiFlutter,
   SiGithub,
+  SiGoogleplay,
   SiKotlin,
   SiLaravel,
   SiNextdotjs,
   SiPostgresql,
   SiReact,
+  SiTelegram,
   SiVite,
 } from 'react-icons/si'
 
@@ -37,6 +49,16 @@ const skills: Skill[] = [
   { icon: <SiDocker />, label: 'Docker' },
 ]
 
+const integrations: Skill[] = [
+  { icon: <FaCreditCard />, label: 'DOKU', caption: 'Pembayaran' },
+  { icon: <FaTruckFast />, label: 'Biteship', caption: 'Pengiriman' },
+  { icon: <SiGoogleplay />, label: 'Google Play', caption: 'Billing & rilis aplikasi' },
+  { icon: <SiFirebase />, label: 'Firebase', caption: 'Notifikasi' },
+  { icon: <SiTelegram />, label: 'Telegram Bot', caption: 'Kirim pesan' },
+  { icon: <FaFileLines />, label: 'OCR', caption: 'Baca teks dari gambar' },
+  { icon: <FaTags />, label: 'RFID', caption: 'Identifikasi otomatis' },
+]
+
 const tools: Skill[] = [{ icon: <FaFlask />, label: 'TestSpriteAI', caption: 'Testing' }]
 
 function Skills() {
@@ -51,6 +73,17 @@ function Skills() {
             <div className="skill-card__icon">{skill.icon}</div>
             <p className="skill-card__label">{skill.label}</p>
             {skill.caption && <p className="skill-card__caption">{skill.caption}</p>}
+          </div>
+        ))}
+      </div>
+
+      <p className="section__subtitle section__subtitle--tools">Integrasi</p>
+      <div className="skills__grid">
+        {integrations.map((item) => (
+          <div className="skill-card" key={item.label}>
+            <div className="skill-card__icon">{item.icon}</div>
+            <p className="skill-card__label">{item.label}</p>
+            {item.caption && <p className="skill-card__caption">{item.caption}</p>}
           </div>
         ))}
       </div>
