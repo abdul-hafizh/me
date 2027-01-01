@@ -2,7 +2,12 @@ import { FaBriefcase } from 'react-icons/fa6'
 
 const experiences = [
   {
-    period: '2024 - Sekarang',
+    period: '2026 - Sekarang',
+    role: 'Freelance Software Developer',
+    place: 'PT Snapy Digital Indonesia',
+  },
+  {
+    period: '2024 - 2026',
     role: 'Software Developer',
     place: 'PT. Indoportal Internasional Indonesia',
   },
